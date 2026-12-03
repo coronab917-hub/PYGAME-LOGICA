@@ -26,3 +26,8 @@ El repositorio `PYGAME-LOGICA` se organiza con las siguientes ramas:
 - **`v01`:** Rama de integración y desarrollo de la versión actual del juego (**Block Traffic**). Desde aquí se hacen `merge` hacia `main` cuando una versión queda probada.
 - **`actividad1`:** Almacena las prácticas iniciales de Pygame (`juegos.py`, `mejora.py`, `microproyecto.py`).
 - **`actividad2`:** Almacena la evolución hacia el proyecto integrador (`block_trafick.py` y `record.txt`).
+
+## Ejecución con Docker
+
+1. Ejecuta en la raíz del proyecto: `docker compose up --build`
+2. Abre `http://localhost:8000` en tu navegador y haz clic en **"Ready to start!"**.

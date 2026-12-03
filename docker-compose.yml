@@ -1,0 +1,6 @@
+services:
+  block-traffic:
+    build: .
+    container_name: block-traffic-app
+    ports:
+      - "8000:8080"
